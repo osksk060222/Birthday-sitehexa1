@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Aakanksha ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#ff4f8b,#ff9ec4,#ffd6e7);
+color:white;
+overflow-x:hidden;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:65px;
+font-family:'Great Vibes',cursive;
+text-shadow:0 0 20px #fff;
+}
+
+.hero h2{
+margin-top:15px;
+font-size:35px;
+}
+
+.hero p{
+margin-top:20px;
+max-width:750px;
+font-size:20px;
+line-height:1.8;
+}
+
+.btn{
+margin-top:35px;
+padding:15px 40px;
+border:none;
+border-radius:50px;
+background:white;
+color:#ff2d75;
+font-size:18px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.section{
+padding:80px 20px;
+text-align:center;
+}
+
+.section h2{
+font-size:45px;
+margin-bottom:20px;
+font-family:'Great Vibes',cursive;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+max-width:1100px;
+margin:auto;
+}
+
+.gallery img{
+width:100%;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(255,255,255,.4);
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.card{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(12px);
+padding:35px;
+border-radius:25px;
+line-height:2;
+font-size:20px;
+}
+
+footer{
+padding:40px;
+text-align:center;
+font-size:22px;
+}
+
+.heart{
+position:fixed;
+top:-10px;
+color:white;
+animation:fall linear forwards;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+}
+}
+
+audio{
+display:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+<source src="Kitab(KoshalWorld.Com).mp3" type="audio/mpeg">
+</audio>
+
+<section class="hero">
+
+<h1>Happy Birthday ❤️</h1>
+
+<h2>Aakanksha</h2>
+
+<h3>👻 My Bhootni Ji | ❤️ My Madam Ji</h3>
+
+<p>
+
+Today is not just your birthday...
+
+It is the most beautiful day because the person who makes my world brighter came into this world.
+
+Thank you for being my happiness.
+
+I Love You Forever ❤️
+
+</p>
+
+<button class="btn"
+onclick="document.getElementById('gallery').scrollIntoView()">
+Our Memories ❤️
+</button>
+
+</section>
+
+<section class="section" id="gallery">
+
+<h2>📸 Our Beautiful Memories</h2>
+
+<div class="gallery">
+
+<img src="1000313200.jpg">
+
+<img src="1000313201.jpg">
+
+<img src="1000313202.jpg">
+
+<img src="1000313203.jpg">
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>❤️ Love Area ❤️</h2>
+
+<div class="card">
+
+Dear Aakanksha,
+
+<br><br>
+
+Happy Birthday My Beautiful Madam Ji ❤️
+
+<br><br>
+
+You are the reason behind my smile.
+
+You make every moment special.
+
+Every memory with you is my favorite memory.
+
+Your smile is my peace.
+
+Your eyes are my home.
+
+Your love is the greatest gift of my life.
+
+<br><br>
+
+No matter what happens...
+
+I'll always stand beside you.
+
+I'll always care for you.
+
+I'll always love you.
+
+<br><br>
+
+Happy Birthday My Bhootni Ji ❤️
+
+You are My Forever.
+
+</div>
+
+</section>
+
+<footer>
+
+❤️ Made With Endless Love ❤️
+
+<br><br>
+
+For My Princess
+
+<h2>Aakanksha 👻❤️</h2>
+
+</footer>
+
+<script>
+
+function heart(){
+
+const h=document.createElement("div");
+
+h.classList.add("heart");
+
+h.innerHTML="💖";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.fontSize=(20+Math.random()*30)+"px";
+
+h.style.animationDuration=(3+Math.random()*4)+"s";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},7000);
+
+}
+
+setInterval(heart,250);
+
+</script>
+
+</body>
+</html>
